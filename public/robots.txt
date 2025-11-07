@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agentic-3a9d4893.vercel.app/sitemap.xml
